@@ -73,7 +73,7 @@ Create the object representing an SPK segment of type 1.
 function SPKSegmentType1(daf::DAF, desc::DAFSegmentDescriptor)
 
     header = SPKSegmentHeader1(daf, desc)
-    caches = [SPKSegmentCache1(header) for _ in 1:Threads.nthreads()]
+    caches = [SPKSegmentCache1(header) for _ in 1:nthreadids()]
 
     SPKSegmentType1(header, caches)
 

@@ -59,7 +59,7 @@ function SPKSegmentType2(daf::DAF, desc::DAFSegmentDescriptor)
 
     # Initialise the segment header and cache
     header = SPKSegmentHeader2(daf, desc)
-    caches = [SPKSegmentCache2(header) for _ in 1:Threads.nthreads()]
+    caches = [SPKSegmentCache2(header) for _ in 1:nthreadids()]
 
     SPKSegmentType2(header, caches)
 

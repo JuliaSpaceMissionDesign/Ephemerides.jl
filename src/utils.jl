@@ -1,4 +1,13 @@
 """
+    nthreadids()
+
+The number of thread ids, for the caches that are indexed by `Threads.threadid()`.
+With interactive threads (the default since Julia 1.12), `threadid()` can be larger
+than `Threads.nthreads()`, which counts only the default thread pool.
+"""
+nthreadids() = isdefined(Threads, :maxthreadid) ? Threads.maxthreadid() : Threads.nthreads()
+
+"""
     DAF_RECORD_LENGTH
 
 DAF record length, in bytes.
