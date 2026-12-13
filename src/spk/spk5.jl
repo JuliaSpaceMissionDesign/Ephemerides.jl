@@ -66,7 +66,7 @@ function SPKSegmentType5(daf::DAF, desc::DAFSegmentDescriptor)
 
     # Initialise the segment header and cache
     header = SPKSegmentHeader5(daf, desc)
-    caches = [SPKSegmentCache5(header) for _ in 1:Threads.nthreads()]
+    caches = [SPKSegmentCache5(header) for _ in 1:nthreadids()]
 
     SPKSegmentType5(header, caches)
 

@@ -207,6 +207,7 @@ Ephemerides.SPKSegmentType20
 Ephemerides.normalise_time
 Ephemerides.find_logical_record 
 Ephemerides.get_coefficients!
+Ephemerides.nthreadids
 ```
 
 ## Interpolating Functions
