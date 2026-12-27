@@ -62,8 +62,8 @@ pos = ephem_vector3(eph, 3, 399, time)
 # Compute the position and its derivatives for point 299 with respect to 2
 pvaj = ephem_vector12(eph, 2, 299, time)
 
-# Compute the orientation of axes 31006 (PA440) with respect to 1 (ICRF) at J2000
-angles = ephem_rotation3(eph, 1, 31006, time)
+# Compute the orientation of axes 31008 (PA440) with respect to 1 (ICRF) at J2000
+angles = ephem_rotation3(eph, 1, 31008, time)
 ```
 
 ## Current Limitations
